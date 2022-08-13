@@ -1,1 +1,1 @@
-[bye|myfirst]
+# bye
